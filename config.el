@@ -102,11 +102,13 @@
                 (system-name))))
 (with-eval-after-load 'org
   (setq org-log-done "time"
+	+org-capture-todo-file "todo-inbox.org"
 	org-capture-templates '(
-				("t" "New todo" entry (file+headline +org-capture-todo-file "Inbox") "* TODO %?\n%i\n%a" :prepend t)
+				("t" "New todo" entry (file +org-capture-todo-file) "* TODO %?\n%i\n%a" :prepend t)
 				("n" "New note" entry (file+headline +org-capture-notes-file "Inbox") "* %u %?\n%i\n%a" :prepend t)
 				("j" "Journal" entry (file+olp+datetree +org-capture-journal-file) "* %U %?\n%i\n%a" :prepend t)
 				("p" "Templates for projects")
+				;; TODO: Needs rework to be mapped to project specific files
 				("pt" "Project-local todo" entry (file+headline +org-capture-project-todo-file "Inbox") "* TODO %?\n%i\n%a" :prepend t)
 				("pn" "Project-local notes" entry (file+headline +org-capture-project-notes-file "Inbox") "* %U %?\n%i\n%a" :prepend t)
 				("pc" "Project-local changelog" entry (file+headline +org-capture-project-changelog-file "Unreleased") "* %U %?\n%i\n%a" :prepend t)
