@@ -183,3 +183,8 @@
 (use-package! alarm-clock)
 ;; Eval expresssion is under M-: by default, M-S-; in our case of Colemak
 ;; Pasting of eval-expression should be under SPC-u M-S-; iirc
+
+(defun aether/insert-symbol-name ()
+  (interactive)
+  (insert (completing-read "Symbol name to insert:" obarray #'boundp t))
+  )
