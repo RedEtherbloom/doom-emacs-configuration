@@ -4,3 +4,5 @@
 (package! hass)
 (package! piper-tts :recipe '(:host codeberg :repo "Sshigeru/piper-tts.el" :branch "main"))
 (package! gptel-agent)
+(package! alarm-clock)
+(package! tmr)

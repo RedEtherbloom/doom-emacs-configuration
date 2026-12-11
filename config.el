@@ -177,5 +177,9 @@
 				   )))
 	gptel-model 'astra)
   )
+
+;; TODO: Setup alarm sound and compare which of them is more useful
+(use-package! tmr)
+(use-package! alarm-clock)
 ;; Eval expresssion is under M-: by default, M-S-; in our case of Colemak
 ;; Pasting of eval-expression should be under SPC-u M-S-; iirc
