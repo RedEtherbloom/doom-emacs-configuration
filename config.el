@@ -145,7 +145,7 @@
 			:protocol "http"
 			:host "100.74.165.55:4000"
 			:models '(
-				  (chatgpt-gpt-6
+				  (astra
 				   :capabilities (media tool-use json url responses-api)
 				   :mime-types ("image/jpeg" "image/png" "image/gif" "image/webp")
 				   :description "GPT-6 via astarion"
@@ -175,7 +175,7 @@
 				   :input-cost 0.2
 				   :output-cost 1.2
 				   )))
-	gptel-model 'chatgpt-gpt-6.1-terra)
+	gptel-model 'astra)
   )
 ;; Eval expresssion is under M-: by default, M-S-; in our case of Colemak
 ;; Pasting of eval-expression should be under SPC-u M-S-; iirc
